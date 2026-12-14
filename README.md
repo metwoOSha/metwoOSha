@@ -67,6 +67,26 @@ Create an account with any email; any 16-digit card number pays.
 
 <br>
 
+### 💳 FakePay — Fake Payment Provider
+
+**🔗 Links:** [![Repo](https://img.shields.io/badge/FE%20%2B%20BE-E0234E?style=flat-square&logo=nestjs&logoColor=white)](https://github.com/metwoOSha/FakePay)
+[![Docs](https://img.shields.io/badge/DOCS-5B4BF5?style=flat-square&logo=mdx&logoColor=white)](https://fakepay-dev.vercel.app/docs)
+[![Live](https://img.shields.io/badge/LIVE%20DEMO-4285F4?style=flat-square&logo=vercel&logoColor=white)](https://fakepay-dev.vercel.app)
+
+A payment provider for pet projects and demos that works like Stripe, only the money is pretend: secret API keys, a hosted checkout, expiring payments, refunds, idempotency keys and signed webhooks with retries. Every event is saved in the same transaction as the change it describes (an outbox table), and the delivery loop claims rows with `FOR UPDATE SKIP LOCKED`, so several instances never send one event twice — no Redis needed. Each project gets a dashboard with payments, a webhook log with resend and its keys. The docs are written like a real provider's: guides, integrations for Next.js, NestJS, Express, Laravel, FastAPI and Spring Boot, and an API reference with samples in 8 languages. Monorepo: NestJS 12 + Prisma 7 API, React 19 + Vite site with MDX docs.
+
+<p>
+  <img src="https://raw.githubusercontent.com/metwoOSha/metwoOSha/main/docs/fakepay/landing.png" width="270" />
+  <img src="https://raw.githubusercontent.com/metwoOSha/metwoOSha/main/docs/fakepay/checkout.png" width="270" />
+  <img src="https://raw.githubusercontent.com/metwoOSha/metwoOSha/main/docs/fakepay/payments.png" width="270" />
+</p>
+
+<br>
+
+---
+
+<br>
+
 ### 🔗 Squisher — Link Shortener
 
 **🔗 Links:** [![FE](https://img.shields.io/badge/FE-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://github.com/metwoOSha/Squisher_FE)
