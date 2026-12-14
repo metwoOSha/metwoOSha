@@ -45,6 +45,28 @@
 
 <br>
 
+### 🎬 Ticketember — Cinema Booking
+
+**🔗 Links:** [![FE](https://img.shields.io/badge/FE-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://github.com/metwoOSha/TicketEmber_FE)
+[![BE](https://img.shields.io/badge/BE-E0234E?style=flat-square&logo=nestjs&logoColor=white)](https://github.com/metwoOSha/TicketEmber_BE)
+[![Live](https://img.shields.io/badge/LIVE%20DEMO-4285F4?style=flat-square&logo=vercel&logoColor=white)](https://ticketember.vercel.app)
+
+Cinema booking site and admin CRM: pick a session, hold seats for 15 minutes, pay on a hosted checkout and get tickets with QR codes by email. A seat is sold once even under a race — the order is one transaction that takes seats with a single conditional update, covered by an e2e test that fires parallel requests at the same seat. BullMQ releases expired holds, sends emails with retries and runs the cinema: movies from TMDB weekly, a 7-day schedule for every hall daily. Payments go through FakePay with HMAC-signed webhooks; a payment that arrives after the hold expired is refunded automatically. Refresh tokens are rotated and stored hashed in Redis. Frontend is Next.js 16 with a backend-for-frontend proxy, so the browser never sees a token. Backend: NestJS 12, Prisma 7, Postgres, Redis, BullMQ, Brevo.
+
+Create an account with any email; any 16-digit card number pays.
+
+<p>
+  <img src="https://raw.githubusercontent.com/metwoOSha/metwoOSha/main/docs/ticketember/home.png" width="270" />
+  <img src="https://raw.githubusercontent.com/metwoOSha/metwoOSha/main/docs/ticketember/seats-selected.png" width="270" />
+  <img src="https://raw.githubusercontent.com/metwoOSha/metwoOSha/main/docs/ticketember/admin-dashboard.png" width="270" />
+</p>
+
+<br>
+
+---
+
+<br>
+
 ### 🔗 Squisher — Link Shortener
 
 **🔗 Links:** [![FE](https://img.shields.io/badge/FE-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://github.com/metwoOSha/Squisher_FE)
