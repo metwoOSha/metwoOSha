@@ -3,7 +3,6 @@
 <p align="center">
   💬 <a href="https://t.me/dima_mtv">Telegram</a> &nbsp;·&nbsp;
   ✉️ <a href="mailto:dimadobrovolski@gmail.com">Email</a> &nbsp;·&nbsp;
-  📄 <a href="https://resume-drab-three-79.vercel.app/">Résumé</a>
 </p>
 
 ---
